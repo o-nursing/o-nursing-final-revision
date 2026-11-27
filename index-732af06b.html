@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="description" content="المراجعة النهائية O.Nursing مع Miss Omnia Elsayed: 25 يوم، 5 مواد، أورال يومي" />
+<meta property="og:title" content="المراجعة النهائية | O.Nursing" />
+<meta name="theme-color" content="#0b4f4a" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>المراجعة النهائية | O.Nursing — Miss Omnia Elsayed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Great+Vibes&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#f4f9f6;
+    --surface:#ffffff;
+    --surface-2:#e9f4ee;
+    --ink:#0d2b21;
+    --ink-soft:#3d5a4f;
+    --line:#cfe3d8;
+    --brand:#0c7a57;
+    --brand-deep:#075c41;
+    --brand-soft:#dff2e8;
+    --gold:#c79a1e;
+    --gold-soft:#f7ecd0;
+    --amber:#e07b12;
+    --danger:#b3372a;
+    --danger-soft:#fbe9e6;
+    --shadow:0 10px 30px rgba(7,60,42,.10);
+    --radius:18px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#081c15;
+      --surface:#0e2a20;
+      --surface-2:#123528;
+      --ink:#eef7f1;
+      --ink-soft:#b7d3c4;
+      --line:#1f4a38;
+      --brand:#2fbd8d;
+      --brand-deep:#57d3a6;
+      --brand-soft:#123a2b;
+      --gold:#e3b93e;
+      --gold-soft:#2c2410;
+      --amber:#f59a3c;
+      --danger:#ff9a8a;
+      --danger-soft:#3a1a14;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *{animation:none!important;transition:none!important}
+  }
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Cairo",system-ui,sans-serif;
+    line-height:1.75;font-size:17px;
+    padding-bottom:84px;
+  }
+  img{max-width:100%}
+  a{color:var(--brand-deep)}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 18px}
+
+  /* ---------- Decorative brand ---------- */
+  .brand{display:inline-flex;flex-direction:column;align-items:center;gap:2px;line-height:1}
+  .brand-row{display:inline-flex;align-items:center;gap:12px}
+  .brand-star{color:var(--gold);font-size:20px;line-height:1}
+  .brand-script{
+    font-family:"Great Vibes",cursive;font-weight:400;
+    color:var(--brand);letter-spacing:.5px;line-height:1.05;
+  }
+  .brand-script .dot{color:var(--amber)}
+  .brand-wave{display:block;width:78%;height:10px;margin-top:2px}
+  .brand-wave path{stroke:var(--gold);stroke-width:2.4;fill:none;stroke-linecap:round}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:
+      radial-gradient(560px 260px at 85% -60px, var(--brand-soft), transparent 70%),
+      linear-gradient(180deg, var(--surface) 0%, var(--bg) 100%);
+    border-bottom:1px solid var(--line);
+    padding:44px 0 38px;text-align:center;
+  }
+  .hero .brand-script{font-size:64px}
+  .hero-kicker{
+    display:inline-block;margin-top:16px;padding:5px 16px;border-radius:999px;
+    background:var(--brand);color:#fff;font-weight:800;font-size:14px;letter-spacing:.4px;
+  }
+  .hero h1{font-size:clamp(30px,6vw,46px);font-weight:900;margin:14px 0 4px;line-height:1.35}
+  .hero h1 .fire{color:var(--amber)}
+  .hero .teacher{font-size:19px;font-weight:700;color:var(--ink-soft);margin:0}
+  .hero .teacher b{color:var(--brand-deep)}
+  .hero .lead{max-width:720px;margin:18px auto 0;font-size:18px;color:var(--ink-soft)}
+  .hero .lead b{color:var(--ink)}
+  .hero-stats{
+    display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px auto 0;max-width:760px;
+  }
+  .stat{
+    background:var(--surface);border:1px solid var(--line);border-radius:14px;
+    padding:10px 18px;min-width:128px;box-shadow:var(--shadow);
+  }
+  .stat b{display:block;font-size:24px;font-weight:900;color:var(--brand-deep);line-height:1.2}
+  .stat span{font-size:14px;color:var(--ink-soft);font-weight:600}
+  .hero-cta{margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:52px;padding:12px 30px;border-radius:14px;border:0;cursor:pointer;
+    font-family:inherit;font-size:18px;font-weight:800;text-decoration:none;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(12,122,87,.30)}
+  .btn-primary:hover{background:var(--brand-deep)}
+  .btn-ghost{background:transparent;color:var(--brand-deep);border:2px solid var(--brand)}
+
+  /* ---------- Sections ---------- */
+  section{padding:46px 0 8px}
+  .sec-head{text-align:center;margin-bottom:26px}
+  .sec-head h2{font-size:clamp(24px,4.5vw,32px);font-weight:900;margin:0 0 6px}
+  .sec-head p{margin:0;color:var(--ink-soft);max-width:640px;margin-inline:auto}
+  .sec-num{
+    display:inline-block;background:var(--gold-soft);color:var(--gold);
+    border:1px solid var(--gold);border-radius:999px;padding:2px 14px;
+    font-weight:800;font-size:14px;margin-bottom:10px;
+  }
+
+  /* ---------- Subjects / 25 days ---------- */
+  .days-bar{
+    display:flex;height:44px;border-radius:12px;overflow:hidden;
+    border:1px solid var(--line);box-shadow:var(--shadow);direction:ltr;
+  }
+  .days-bar div{
+    height:100%;display:flex;align-items:center;justify-content:center;
+    color:#fff;font-weight:800;font-size:14px;transition:filter .2s, opacity .2s;cursor:pointer;
+  }
+  .days-bar div.dim{opacity:.28}
+  .seg-obs{background:#0c7a57}.seg-ped{background:#2e9e77}.seg-he{background:#57b98f}
+  .seg-stat{background:#e07b12}.seg-res{background:#b3560f}
+  .days-total{text-align:center;font-weight:800;color:var(--ink-soft);margin:10px 0 22px}
+  .days-total b{color:var(--brand-deep);font-size:20px}
+  .subjects{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+  .subject{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px 16px;text-align:center;cursor:pointer;box-shadow:var(--shadow);
+    transition:border-color .2s, transform .2s;font-family:inherit;width:100%;
+  }
+  .subject:hover{transform:translateY(-2px)}
+  .subject.active{border-color:var(--brand);outline:2px solid var(--brand)}
+  .subject .ic{font-size:30px;line-height:1.2}
+  .subject h3{margin:6px 0 2px;font-size:17px;font-weight:800}
+  .subject .en{direction:ltr;font-size:13px;color:var(--ink-soft);font-weight:600}
+  .subject .days{
+    display:inline-block;margin-top:10px;background:var(--brand-soft);color:var(--brand-deep);
+    border-radius:999px;padding:3px 16px;font-weight:900;font-size:16px;
+  }
+  .subject .hint{font-size:12.5px;color:var(--ink-soft);margin-top:8px}
+
+  /* ---------- Contents list ---------- */
+  .contents{display:grid;grid-template-columns:1fr;gap:14px}
+  @media(min-width:760px){.contents{grid-template-columns:1fr 1fr}}
+  .content-item{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px;box-shadow:var(--shadow);display:flex;gap:16px;align-items:flex-start;
+  }
+  .content-item .num{
+    flex:0 0 auto;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;font-weight:900;font-size:20px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .content-item h3{margin:0 0 6px;font-size:19px;font-weight:800}
+  .content-item h3 .en{direction:ltr;display:inline-block;font-size:15px;color:var(--brand-deep)}
+  .content-item ul{margin:0;padding-inline-start:20px;color:var(--ink-soft);font-size:15.5px}
+  .content-item ul li{margin:2px 0}
+  .content-item.wide{grid-column:1/-1}
+  .deadline{
+    display:inline-block;background:var(--danger-soft);color:var(--danger);
+    border-radius:8px;padding:2px 10px;font-weight:800;font-size:14px;margin-top:6px;
+  }
+
+  /* ---------- Surprise ---------- */
+  .surprise{
+    margin-top:26px;border-radius:22px;padding:30px 24px;text-align:center;
+    background:linear-gradient(135deg, var(--brand-deep), var(--brand));
+    color:#fff;box-shadow:var(--shadow);
+  }
+  @media (prefers-color-scheme: dark){
+    .surprise{background:linear-gradient(135deg,#0a4a34,#0c7a57)}
+  }
+  .surprise .tag{
+    display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);
+    border-radius:999px;padding:3px 16px;font-weight:800;font-size:14px;
+  }
+  .surprise h3{margin:12px 0 4px;font-size:26px;font-weight:900}
+  .surprise h3 .en{direction:ltr;font-family:"Great Vibes",cursive;font-weight:400;font-size:34px;color:#ffd968}
+  .surprise p{margin:6px auto 0;max-width:560px;color:#e6f5ee;font-size:17px}
+
+  /* ---------- Daily system ---------- */
+  .rules{display:grid;grid-template-columns:1fr;gap:12px}
+  @media(min-width:760px){.rules{grid-template-columns:1fr 1fr}}
+  .rule{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px 20px;box-shadow:var(--shadow);display:flex;gap:14px;align-items:flex-start;
+  }
+  .rule .ic{font-size:26px;line-height:1.3}
+  .rule p{margin:0}
+  .rule b{color:var(--brand-deep)}
+  .goal-line{
+    margin-top:16px;text-align:center;font-weight:800;font-size:18px;color:var(--brand-deep);
+    background:var(--brand-soft);border:1px dashed var(--brand);border-radius:14px;padding:14px;
+  }
+
+  /* ---------- Oral ---------- */
+  .oral{
+    background:var(--surface);border:1px solid var(--line);border-radius:22px;
+    box-shadow:var(--shadow);padding:28px 24px;
+    display:grid;grid-template-columns:1fr;gap:22px;
+  }
+  @media(min-width:760px){.oral{grid-template-columns:280px 1fr}}
+  .oral-time{text-align:center;background:var(--surface-2);border-radius:16px;padding:22px 14px;align-self:start}
+  .oral-time .clock{font-size:44px;line-height:1}
+  .oral-time b{display:block;font-size:34px;font-weight:900;color:var(--brand-deep);margin-top:6px}
+  .oral-time span{color:var(--ink-soft);font-weight:700}
+  .oral-time .q{
+    display:inline-block;margin-top:12px;background:var(--brand);color:#fff;
+    border-radius:999px;padding:4px 18px;font-weight:800;font-size:15px;
+  }
+  .oral h3{margin:0 0 8px;font-size:20px;font-weight:800}
+  .oral p{margin:0 0 12px;color:var(--ink-soft)}
+  .checklist{list-style:none;margin:0;padding:0}
+  .checklist li{
+    padding:9px 12px;border-radius:10px;background:var(--bg);margin-bottom:8px;
+    display:flex;gap:10px;align-items:flex-start;font-size:16px;
+  }
+  .checklist li::before{content:"✓";color:var(--brand);font-weight:900;flex:0 0 auto}
+  .oral .note{font-weight:800;color:var(--brand-deep);margin-top:6px}
+
+  /* ---------- Pricing ---------- */
+  .price-card{
+    background:var(--surface);border:2px solid var(--brand);border-radius:24px;
+    box-shadow:var(--shadow);padding:34px 24px;text-align:center;max-width:620px;margin:0 auto;
+  }
+  .price-card .lbl{font-weight:800;color:var(--ink-soft);font-size:17px}
+  .price-amount{font-size:64px;font-weight:900;color:var(--brand-deep);line-height:1.15;margin:6px 0 0}
+  .price-amount small{font-size:24px;font-weight:800}
+  .price-card .incl{font-size:18px;font-weight:700;margin:4px 0 0}
+  .price-notes{
+    text-align:start;max-width:480px;margin:22px auto 0;background:var(--bg);
+    border:1px solid var(--line);border-radius:14px;padding:16px 20px;
+  }
+  .price-notes p{margin:6px 0;font-size:15.5px}
+  .price-notes .warn{color:var(--danger);font-weight:800}
+  .price-card .btn{margin-top:24px;width:100%;max-width:420px}
+  @media(min-width:560px){.price-card .btn{width:auto}}
+
+  /* ---------- Finale ---------- */
+  .finale{text-align:center;padding:52px 0 10px}
+  .finale p{max-width:640px;margin:0 auto 10px;color:var(--ink-soft);font-size:18px}
+  .finale .slogan{
+    direction:ltr;font-weight:900;letter-spacing:1px;font-size:clamp(19px,4vw,26px);
+    color:var(--brand-deep);margin:22px 0 4px;line-height:1.5;
+  }
+  .finale .brand-script{font-size:52px}
+  .finale .mission{font-weight:800;font-size:18px;margin-top:8px}
+  .finale .mission span{color:var(--danger)}
+  footer{
+    border-top:1px solid var(--line);margin-top:36px;padding:20px 0 8px;
+    text-align:center;color:var(--ink-soft);font-size:14.5px;
+  }
+
+  /* ---------- Sticky bar ---------- */
+  .sticky{
+    position:fixed;inset-inline:0;bottom:0;z-index:20;
+    background:var(--surface);border-top:1px solid var(--line);
+    padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    display:flex;align-items:center;gap:12px;justify-content:space-between;
+    box-shadow:0 -6px 18px rgba(0,0,0,.08);
+    transform:translateY(110%);transition:transform .3s ease;
+  }
+  .sticky.show{transform:translateY(0)}
+  .sticky .t{font-weight:800;font-size:15px;line-height:1.4}
+  .sticky .t small{display:block;color:var(--ink-soft);font-weight:600;font-size:13px}
+  .sticky .btn{min-height:48px;padding:10px 26px;font-size:17px;flex:0 0 auto}
+  @media(min-width:760px){.sticky{justify-content:center;gap:28px}}
+
+/* ===== PRO MOTION LAYER ===== */
+:root{--grad:linear-gradient(120deg,#0c7a57,#2fbd8d 45%,#c79a1e);--glass:rgba(255,255,255,.72);--ring:rgba(12,122,87,.18)}
+@media (prefers-color-scheme: dark){:root{--glass:rgba(14,42,32,.7);--ring:rgba(47,189,141,.25)}}
+body{overflow-x:hidden}
+.progress{position:fixed;top:0;inset-inline:0;height:4px;z-index:50;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--grad);transform-origin:right;border-radius:0 0 4px 4px;box-shadow:0 0 12px rgba(47,189,141,.6)}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.aurora span{position:absolute;border-radius:50%;filter:blur(80px);opacity:.45;animation:float 18s ease-in-out infinite}
+.aurora span:nth-child(1){width:420px;height:420px;background:#2fbd8d;top:-120px;right:-80px}
+.aurora span:nth-child(2){width:360px;height:360px;background:#e3b93e;top:40%;left:-120px;animation-delay:-6s;opacity:.28}
+.aurora span:nth-child(3){width:380px;height:380px;background:#0c7a57;bottom:-140px;right:20%;animation-delay:-12s;opacity:.3}
+@keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(40px,-50px) scale(1.15)}}
+.hero{position:relative;overflow:hidden;background:transparent;border-bottom:0;padding:64px 0 54px}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:60px;background:linear-gradient(180deg,transparent,var(--bg))}
+.hero .brand-script{font-size:76px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shine 6s linear infinite}
+.hero .brand-script .dot{color:var(--amber);-webkit-text-fill-color:var(--amber)}
+@keyframes shine{to{background-position:-200% 0}}
+.brand-star{animation:spin 8s linear infinite;display:inline-block}
+@keyframes spin{to{transform:rotate(360deg)}}
+.brand-wave path{stroke-dasharray:260;stroke-dashoffset:260;animation:draw 2.2s .4s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero-kicker{animation:pulse 2.6s ease-in-out infinite;box-shadow:0 8px 24px rgba(12,122,87,.35)}
+@keyframes pulse{50%{transform:scale(1.05)}}
+.hero h1{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:clamp(38px,8vw,64px)}
+.hero .stat{background:var(--glass);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:transform .3s,box-shadow .3s}
+.hero .stat:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(7,60,42,.2)}
+.btn{position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--grad);background-size:160% 100%;animation:btnflow 5s ease infinite}
+.btn-primary:hover{background-size:160% 100%}
+@keyframes btnflow{50%{background-position:100% 0}}
+.btn-primary::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:sweep 3.2s ease-in-out infinite}
+@keyframes sweep{0%{left:-60%}60%,100%{left:130%}}
+.marquee{overflow:hidden;background:var(--brand-deep);color:#fff;direction:ltr;white-space:nowrap;padding:10px 0;font-weight:800;letter-spacing:1px;transform:rotate(-1deg);margin:8px -10px 0}
+.marquee div{display:inline-block;animation:marq 28s linear infinite}
+.marquee span{margin:0 22px}
+@keyframes marq{to{transform:translateX(-50%)}}
+.js .reveal{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+.subject,.content-item,.rule{position:relative;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .3s;background:var(--glass);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.subject:hover,.content-item:hover,.rule:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(7,60,42,.18);border-color:var(--brand)}
+.subject.active{border-color:var(--gold);box-shadow:0 0 0 4px var(--ring),0 20px 44px rgba(7,60,42,.18);transform:translateY(-6px)}
+.subject .ic{font-size:34px;display:inline-block;transition:transform .4s}
+.subject:hover .ic{transform:scale(1.3) rotate(-8deg)}
+.content-item .num{background:var(--grad);box-shadow:0 0 0 6px var(--ring);transition:transform .4s}
+.content-item:hover .num{transform:rotate(360deg) scale(1.1)}
+.rule .ic{transition:transform .4s}.rule:hover .ic{transform:scale(1.3) rotate(10deg)}
+.days-bar div{transform-origin:right;transform:scaleX(0);transition:transform 1s cubic-bezier(.2,.7,.2,1),opacity .2s,filter .2s}
+.days-bar.in div{transform:scaleX(1)}
+.days-bar.in div:nth-child(2){transition-delay:.12s}.days-bar.in div:nth-child(3){transition-delay:.24s}.days-bar.in div:nth-child(4){transition-delay:.36s}.days-bar.in div:nth-child(5){transition-delay:.48s}
+.days-bar div:hover{filter:brightness(1.15)}
+.timeline{display:grid;grid-template-columns:repeat(25,1fr);gap:4px;direction:ltr;margin:0 0 18px}
+.timeline i{aspect-ratio:1;border-radius:6px;background:var(--line);transform:scale(0);transition:transform .4s cubic-bezier(.3,1.6,.5,1),background .3s,opacity .2s}
+.timeline.in i{transform:scale(1);transition-delay:calc(var(--i)*30ms)}
+.timeline i.obs{background:#0c7a57}.timeline i.ped{background:#2e9e77}.timeline i.he{background:#57b98f}.timeline i.stat{background:#e07b12}.timeline i.res{background:#b3560f}
+.timeline i.dim{opacity:.2}
+@media(max-width:560px){.timeline{grid-template-columns:repeat(13,1fr)}}
+.surprise{position:relative;overflow:hidden;background:linear-gradient(135deg,#075c41,#0c7a57,#1c9a73,#075c41);background-size:300% 300%;animation:grad 10s ease infinite}
+@keyframes grad{50%{background-position:100% 100%}}
+.surprise::before{content:"";position:absolute;inset:-50%;background:conic-gradient(from 0deg,transparent,rgba(255,217,104,.25),transparent 30%);animation:spin 9s linear infinite}
+.surprise>*{position:relative}
+.surprise h3 .en{display:inline-block;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.oral{background:var(--glass);backdrop-filter:blur(10px)}
+.oral-time .clock{display:inline-block;animation:tick 2s steps(2) infinite}
+@keyframes tick{0%{transform:rotate(-8deg)}100%{transform:rotate(8deg)}}
+.checklist li{transition:transform .3s,background .3s}.checklist li:hover{transform:translateX(-8px);background:var(--brand-soft)}
+.checklist li::before{background:var(--brand);color:#fff;width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:13px;margin-top:3px}
+.price-card{position:relative;border:0;background:var(--surface);isolation:isolate}
+.price-card::before{content:"";position:absolute;inset:-3px;border-radius:27px;background:conic-gradient(from var(--a,0deg),#0c7a57,#e3b93e,#2fbd8d,#0c7a57);z-index:-1;animation:rot 6s linear infinite}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes rot{to{--a:360deg}}
+.price-card::after{content:"";position:absolute;inset:0;border-radius:24px;background:var(--surface);z-index:-1}
+.price-amount{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+.goal-line{background:linear-gradient(90deg,var(--brand-soft),var(--gold-soft),var(--brand-soft));background-size:200% 100%;animation:shine 8s linear infinite}
+.sticky{background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.sec-num{background:var(--grad);color:#fff;border:0}
+.sec-head h2{position:relative;display:inline-block}
+.sec-head h2::after{content:"";display:block;height:4px;border-radius:4px;background:var(--grad);width:0;margin:6px auto 0;transition:width .9s .3s ease}
+.sec-head.in h2::after{width:70%}
+.toTop{position:fixed;bottom:96px;inset-inline-start:16px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:20px;cursor:pointer;z-index:30;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.toTop.show{opacity:1;pointer-events:auto}.toTop:hover{transform:translateY(-4px)}
+.confetti{position:fixed;top:-10px;width:9px;height:14px;z-index:60;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg);opacity:.8}}
+@media (prefers-reduced-motion: reduce){.js .reveal{opacity:1;transform:none}.days-bar div,.timeline i{transform:none}.aurora{display:none}}
+
+/* ===== PALETTE v2: deep teal + navy + warm gold ===== */
+:root{--bg:#f5f8f8;--surface:#fff;--surface-2:#e8f1f1;--ink:#0b1f2a;--ink-soft:#475f6b;--line:#d5e3e4;--brand:#0f766e;--brand-deep:#0b4f4a;--brand-soft:#dcf0ee;--gold:#b8862b;--gold-soft:#f7eed9;--amber:#d97706;--danger:#b4323a;--danger-soft:#fbe9ea;--shadow:0 10px 30px rgba(11,50,60,.10);--grad:linear-gradient(120deg,#0b4f4a,#0f9488 50%,#d4a537);--glass:rgba(255,255,255,.78);--ring:rgba(15,118,110,.18)}
+@media (prefers-color-scheme: dark){:root{--bg:#07141a;--surface:#0d2229;--surface-2:#133039;--ink:#eaf4f4;--ink-soft:#a9c4c8;--line:#1d414a;--brand:#2dd4bf;--brand-deep:#5eead4;--brand-soft:#0f3a40;--gold:#e5b94e;--gold-soft:#2b2411;--amber:#f59e0b;--danger:#ff9aa0;--danger-soft:#3a1a1d;--shadow:0 10px 30px rgba(0,0,0,.4);--grad:linear-gradient(120deg,#14b8a6,#5eead4 50%,#e5b94e);--glass:rgba(13,34,41,.75);--ring:rgba(45,212,191,.25)}}
+.seg-obs,.timeline i.obs{background:#0b4f4a}.seg-ped,.timeline i.ped{background:#0f766e}.seg-he,.timeline i.he{background:#14a39a}.seg-stat,.timeline i.stat{background:#c58a1f}.seg-res,.timeline i.res{background:#8a5a12}
+.aurora span:nth-child(1){background:#14b8a6}.aurora span:nth-child(2){background:#d4a537}.aurora span:nth-child(3){background:#0b4f4a}
+.btn-primary,.sec-num,.content-item .num{color:#fff}
+.btn-primary{box-shadow:0 8px 22px rgba(11,79,74,.32)}
+.marquee{background:#0b2a33}
+.surprise,.surprise::before{}
+.surprise{background:linear-gradient(135deg,#0b2a33,#0b4f4a,#0f766e,#0b2a33);background-size:300% 300%;animation:grad 10s ease infinite}
+.surprise h3 .en{color:#f2cf6b}
+.price-card::before{background:conic-gradient(from var(--a,0deg),#0b4f4a,#d4a537,#14b8a6,#0b4f4a)}
+.hero .stat b,.price-amount{color:var(--brand-deep)}
+.price-amount{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sticky .btn,.hero-kicker{background:var(--brand-deep);color:#fff}
+@media (prefers-color-scheme: dark){.sticky .btn,.hero-kicker,.btn-primary{color:#042f2e}.hero-kicker{background:var(--brand)}.content-item .num,.sec-num{color:#042f2e}.marquee{background:#0d2229;color:#5eead4}}
+
+.notes-list{list-style:none;margin:20px auto 0;padding:0;max-width:620px;text-align:start;display:grid;gap:10px}
+.notes-list li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:12px;padding:10px 14px 10px 14px;display:flex;gap:10px;align-items:flex-start;font-size:16.5px;color:#fff;transition:transform .3s,background .3s}
+.notes-list li:hover{transform:translateX(-6px);background:rgba(255,255,255,.2)}
+.notes-list li::before{content:"✓";flex:0 0 auto;width:22px;height:22px;margin-top:2px;border-radius:50%;background:#f2cf6b;color:#0b2a33;font-weight:900;font-size:13px;display:inline-flex;align-items:center;justify-content:center}
+.surprise .notes-extra{max-width:620px;margin:20px auto 0;padding:16px 18px;border-radius:14px;background:rgba(242,207,107,.16);border:1px dashed #f2cf6b}
+.surprise .notes-extra b{font-size:20px;color:#f2cf6b}
+.surprise .notes-extra p{margin:6px 0 0;color:#fff;font-size:16.5px}
+
+/* ===== FIX: timeline + bar sizing ===== */
+.days-bar{width:100%;max-width:100%}
+.days-bar div{min-width:0;flex:none}
+.timeline{grid-template-columns:repeat(25,minmax(0,1fr));width:100%;max-width:100%;overflow:hidden}
+.timeline i{aspect-ratio:auto;height:34px;min-width:0;display:flex;align-items:center;justify-content:center;color:#fff;font-style:normal;font-weight:800;font-size:12px;line-height:1}
+@media(max-width:900px){.timeline{grid-template-columns:repeat(13,minmax(0,1fr))}.timeline i{height:30px;font-size:11px}}
+@media(max-width:420px){.timeline{grid-template-columns:repeat(9,minmax(0,1fr))}}
+
+/* ===== FIX: balanced subject cards ===== */
+.subjects{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.subject{flex:0 0 calc((100% - 48px)/5);min-width:0;padding:18px 10px}
+@media(max-width:900px){.subject{flex-basis:calc((100% - 24px)/3)}}
+@media(max-width:560px){.subject{flex-basis:calc((100% - 12px)/2)}.subject h3{font-size:16px}}
+
+/* ===== v3: navy + coral palette ===== */
+:root{--bg:#f6f7fb;--surface:#fff;--surface-2:#e9ecf6;--ink:#0f1a3a;--ink-soft:#55607f;--line:#d9deee;--brand:#1e3a8a;--brand-deep:#142a66;--brand-soft:#e3e9fb;--gold:#e8590c;--gold-soft:#ffe8dc;--amber:#f97316;--grad:linear-gradient(120deg,#142a66,#3b5bdb 55%,#f97316);--glass:rgba(255,255,255,.8);--ring:#1e3a8a2e}
+.progress i{box-shadow:0 0 12px rgba(249,115,22,.55)}
+.seg-obs,.timeline i.obs{background:#142a66}.seg-ped,.timeline i.ped{background:#2c4bb5}.seg-he,.timeline i.he{background:#5c7cfa}.seg-stat,.timeline i.stat{background:#f97316}.seg-res,.timeline i.res{background:#c2410c}
+.aurora span:nth-child(1){background:#5c7cfa}.aurora span:nth-child(2){background:#fb923c}.aurora span:nth-child(3){background:#1e3a8a}
+.marquee,.sticky .btn,.hero-kicker{background:#0b1430;color:#fff}
+.surprise{background:linear-gradient(135deg,#0b1430,#142a66,#1e3a8a,#0b1430)!important}
+.surprise h3 .en,.surprise .notes-extra b{color:#ffe08a}
+.notes-list li::before{background:#ffe08a;color:#0b1430}
+.surprise .notes-extra{border-color:#ffe08a;background:rgba(255,224,138,.14)}
+.price-card::before{background:conic-gradient(from var(--a,0deg),#142a66,#f97316,#5c7cfa,#142a66)}
+.hero .brand-script .dot{-webkit-text-fill-color:#f97316}
+.btn-ghost{color:#142a66;border-color:#1e3a8a}
+.hero .stat b{color:#142a66}
+.subject:hover,.content-item:hover,.rule:hover{box-shadow:0 20px 44px rgba(20,42,102,.18)}
+@media (prefers-color-scheme: dark){
+:root{--bg:#070d1f;--surface:#0f1832;--surface-2:#16224a;--ink:#eef1fb;--ink-soft:#a9b4d6;--line:#233463;--brand:#7c9bff;--brand-deep:#a9bdff;--brand-soft:#16224a;--gold:#fb923c;--gold-soft:#2e1a0e;--amber:#f97316;--danger:#ff9aa0;--danger-soft:#3a1a1d;--shadow:0 10px 30px rgba(0,0,0,.45);--grad:linear-gradient(120deg,#5c7cfa,#a9bdff 50%,#fb923c);--glass:rgba(15,24,50,.75);--ring:rgba(124,155,255,.25)}
+.seg-obs,.timeline i.obs{background:#2c4bb5}.seg-ped,.timeline i.ped{background:#3b5bdb}.seg-he,.timeline i.he{background:#5c7cfa}.seg-stat,.timeline i.stat{background:#f97316}.seg-res,.timeline i.res{background:#c2410c}
+.sticky .btn,.hero-kicker,.btn-primary{color:#fff}.hero-kicker{background:#1e3a8a}.content-item .num,.sec-num{color:#fff}
+.marquee{background:#0f1832;color:#a9bdff}
+.hero .stat b,.btn-ghost{color:#a9bdff}.btn-ghost{border-color:#5c7cfa}
+.subject:hover,.content-item:hover,.rule:hover{box-shadow:0 20px 44px rgba(0,0,0,.5)}
+}
+/* ===== v3: motion ===== */
+/* pen underline */
+.sec-head h2::after{height:9px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 9' preserveAspectRatio='none'%3E%3Cpath d='M0 5 Q7.5 0 15 5 T30 5 T45 5 T60 5' fill='none' stroke='%23f97316' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x left center/60px 9px;width:0;margin-top:4px;transition:width 1s .3s cubic-bezier(.4,0,.2,1)}
+.sec-head.in h2::after{width:100%}
+/* day squares fill in */
+@keyframes dayFill{from{background:var(--line);color:transparent}to{}}
+.timeline.in i{animation:dayFill .5s both;animation-delay:calc(var(--i)*70ms + .3s)}
+/* ECG */
+.ecg{position:absolute;inset-inline:0;bottom:70px;width:100%;height:90px;opacity:.28;pointer-events:none;z-index:0}
+.ecg path{fill:none;stroke:#f97316;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:420 1580;stroke-dashoffset:420;animation:ecg 4.5s linear infinite}
+@keyframes ecg{to{stroke-dashoffset:-1580}}
+.hero .wrap{position:relative;z-index:1}
+/* card flip + day range */
+@keyframes flip{0%{transform:perspective(700px) rotateY(0)}50%{transform:perspective(700px) rotateY(90deg)}100%{transform:perspective(700px) rotateY(0)}}
+.subject.flip{animation:flip .55s ease}
+.subject .range{display:none;font-size:13px;font-weight:800;color:var(--brand);margin-top:8px}
+.subject.active .range{display:block}.subject.active .hint{display:none}
+.aurora{transform:translate3d(0,var(--py,0px),0);will-change:transform}
+@media (prefers-reduced-motion: reduce){.ecg path{animation:none;stroke-dasharray:none}.timeline.in i,.subject.flip{animation:none}}
+@media(max-width:560px){.hero-stats{display:grid!important;grid-template-columns:1fr 1fr;gap:10px}.hero-stats .stat{min-width:0}}</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="wrap">
+    <span class="brand" aria-label="O.Nursing">
+      <span class="brand-row">
+        <span class="brand-star">✦</span>
+        <span class="brand-script">O<span class="dot">.</span>Nursing</span>
+        <span class="brand-star">✦</span>
+      </span>
+      <svg class="brand-wave" viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6 Q 27 1, 52 6 T 102 6 T 152 6 T 198 6"/></svg>
+    </span>
+
+    <div><span class="hero-kicker">🔥 FINAL REVISION FOR NURSING 🔥</span></div>
+    <h1>المراجعة النهائية</h1>
+    <p class="teacher">مع <b>Miss Omnia Elsayed</b> ❤️</p>
+
+    <p class="lead">
+      مش مجرد مراجعة نهائية.. ده <b>نظام متكامل</b> علشان تدخل امتحانك وأنت مستعد!
+      هنشتغل مع بعض على لمّ المنهج، وتثبيت المعلومات، وحل أكبر قدر ممكن من الأسئلة والبنوك،
+      مع <b>متابعة وتقييم مستمر</b> لكل طالب — هدفنا مش إنك تسمع المحاضرات وخلاص،
+      هدفنا إنك تذاكر، وتحل، وتتقيّم، وتعرف مستواك الحقيقي قبل الامتحان.
+    </p>
+
+    <div class="hero-stats">
+      <div class="stat"><b>25</b><span>يوم مراجعة كاملة</span></div>
+      <div class="stat"><b>5</b><span>مواد كاملة</span></div>
+      <div class="stat"><b>يوميًا</b><span>مهام + أورال شفوي</span></div>
+      <div class="stat"><b>4 فجرًا</b><span>آخر موعد للمهام — اليوم التالي</span></div>
+    </div>
+
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#subscribe">اشترك دلوقتي 🔥</a>
+      <a class="btn btn-ghost" href="#system">اعرف النظام</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ================= 1) SUBJECTS ================= -->
+  <section id="system">
+    <div class="sec-head">
+      <span class="sec-num">أولًا</span>
+      <h2>📚 مدة المراجعة وتوزيع المواد</h2>
+      <p>برنامج كامل لمدة <b>25 يومًا</b>، متقسمة على الخمس مواد كالتالي — دوس على أي مادة عشان تشوف نصيبها من الأيام:</p>
+    </div>
+
+    <div class="days-bar" id="daysBar" role="img" aria-label="توزيع 25 يوم: نسا 6، أطفال 6، تثقيف صحي 5، إحصاء 4، بحث 4">
+      <div class="seg-obs"  data-seg="obs"  style="width:24%">6</div>
+      <div class="seg-ped"  data-seg="ped"  style="width:24%">6</div>
+      <div class="seg-he"   data-seg="he"   style="width:20%">5</div>
+      <div class="seg-stat" data-seg="stat" style="width:16%">4</div>
+      <div class="seg-res"  data-seg="res"  style="width:16%">4</div>
+    </div>
+    <p class="days-total">المجموع: <b>25 يومًا</b> كاملة</p>
+
+    <div class="subjects">
+      <button type="button" class="subject" data-seg="obs">
+        <div class="ic">🩺</div>
+        <h3>النسا والتوليد</h3>
+        <div class="en">Obstetrics &amp; Gynecology</div>
+        <span class="days">6 أيام</span>
+        <div class="hint">دوس عشان تبرزها في الشريط</div>
+      </button>
+      <button type="button" class="subject" data-seg="ped">
+        <div class="ic">👶</div>
+        <h3>الأطفال</h3>
+        <div class="en">Pediatrics</div>
+        <span class="days">6 أيام</span>
+        <div class="hint">دوس عشان تبرزها في الشريط</div>
+      </button>
+      <button type="button" class="subject" data-seg="he">
+        <div class="ic">📖</div>
+        <h3>التثقيف الصحي</h3>
+        <div class="en">Health Education</div>
+        <span class="days">5 أيام</span>
+        <div class="hint">دوس عشان تبرزها في الشريط</div>
+      </button>
+      <button type="button" class="subject" data-seg="stat">
+        <div class="ic">📊</div>
+        <h3>الإحصاء</h3>
+        <div class="en">Statistics</div>
+        <span class="days">4 أيام</span>
+        <div class="hint">دوس عشان تبرزها في الشريط</div>
+      </button>
+      <button type="button" class="subject" data-seg="res">
+        <div class="ic">🔬</div>
+        <h3>البحث العلمي</h3>
+        <div class="en">Research</div>
+        <span class="days">4 أيام</span>
+        <div class="hint">دوس عشان تبرزها في الشريط</div>
+      </button>
+    </div>
+  </section>
+
+  <!-- ================= 2) CONTENTS ================= -->
+  <section>
+    <div class="sec-head">
+      <span class="sec-num">ثانيًا</span>
+      <h2>🎯 محتويات المراجعة لكل مادة</h2>
+      <p>كل مادة عبارة عن نظام متكامل من الشرح والمراجعة والتدريب — مش مجرد فيديوهات!</p>
+    </div>
+
+    <div class="contents">
+      <article class="content-item">
+        <div class="num">1</div>
+        <div>
+          <h3>فيديوهات النقاط المهمة <span class="en">Important Points Videos</span></h3>
+          <ul>
+            <li>فيديو صغير لكل Module.</li>
+            <li>تجميع أهم النقاط والتحديدات المهمة.</li>
+            <li>توضيح الأفكار اللي لازم تركز عليها أثناء المذاكرة.</li>
+            <li>التركيز على المعلومات المهمة والمتكررة في الامتحانات.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="content-item">
+        <div class="num">2</div>
+        <div>
+          <h3>الداتا والملاحظات المهمة <span class="en">Data &amp; Important Notes</span></h3>
+          <ul>
+            <li>توفير الداتا والتحديدات الخاصة بكل Module.</li>
+            <li>تنظيم المعلومات المهمة في صورة تسهّل عليك المذاكرة.</li>
+            <li>التركيز على أهم أجزاء المنهج.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="content-item">
+        <div class="num">3</div>
+        <div>
+          <h3>الخرائط الذهنية <span class="en">Mind Maps</span></h3>
+          <ul>
+            <li>خرائط ذهنية منظمة لكل جزء.</li>
+            <li>ربط المعلومات ببعضها.</li>
+            <li>تسهيل الحفظ والمراجعة السريعة قبل الامتحان.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="content-item">
+        <div class="num">4</div>
+        <div>
+          <h3>بنك الأسئلة <span class="en">Question Bank</span></h3>
+          <ul>
+            <li>ملف أسئلة خاص بكل Module.</li>
+            <li>ملف منفصل بالإجابات النموذجية.</li>
+            <li>مطلوب من كل طالب حل الأسئلة بنفسه بعد كل Module.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="content-item">
+        <div class="num">5</div>
+        <div>
+          <h3>امتحانات إلكترونية <span class="en">Google Forms</span></h3>
+          <ul>
+            <li>امتحان إلكتروني بعد كل Module.</li>
+            <li>اختبار مدى استيعابك للمعلومات.</li>
+            <li>تقييم مستواك وتحديد النقاط اللي محتاجة مراجعة.</li>
+          </ul>
+          <span class="deadline">⏰ آخر موعد لحل الفورم: 4 فجرًا من اليوم التالي (بعد 24 ساعة)</span>
+        </div>
+      </article>
+
+      <article class="content-item">
+        <div class="num">6</div>
+        <div>
+          <h3>الفلاش كاردز <span class="en">Flash Cards</span></h3>
+          <ul>
+            <li>فلاش كاردز للتسميع والتقييم الذاتي.</li>
+            <li>تختبر نفسك بنفسك من غير ما تحتاج حد يسمّعلك.</li>
+            <li>تقيّم مستواك وتحدد مدى حفظك وفهمك للمعلومات.</li>
+            <li>تساعدنا نعرف إنت وصلت لفين في مذاكرتك.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="content-item wide">
+        <div class="num">7</div>
+        <div>
+          <h3>حل البنوك <span class="en">Banks Solving</span></h3>
+          <p style="margin:0 0 8px;color:var(--ink-soft)">
+            مش هنخلص مادة ونبدأ مادة جديدة وننسى اللي قبلها! بعد الانتهاء من كل مادة والانتقال للمادة التالية،
+            هنرجع نراجع المادة السابقة من خلال حل مجموعة من البنوك والأسئلة المهمة، وتشمل:
+          </p>
+          <ul>
+            <li>امتحانات السنوات السابقة.</li>
+            <li>البنوك الاسترشادية.</li>
+            <li>أهم نماذج الأسئلة المتنوعة.</li>
+          </ul>
+          <p style="margin:8px 0 0;color:var(--ink-soft)">
+            والهدف إن المعلومات تفضل ثابتة معاك، وتتدرب على أكبر عدد ممكن من أشكال الأسئلة قبل الامتحان.
+          </p>
+        </div>
+      </article>
+    </div>
+
+    <div class="surprise">
+      <span class="tag">🎁 وأخيرًا.. المفاجأة الكبرى</span>
+      <h3><span class="en">O.Nursing Special Notes</span></h3>
+      <p>مذكرة شاملة لكل جزء وتراب بينزل في الامتحان — والشرح هيكون عليها! 📚</p>
+      <ul class="notes-list">
+        <li>ملخص لأهم وأفيد المعلومات في كل Module بطريقة منظمة ومركزة.</li>
+        <li>تجميع جميع الأسئلة الموجودة في Question Banks وامتحانات السنوات السابقة.</li>
+        <li>التركيز على المعلومات المهمة والمتكررة في الامتحانات.</li>
+        <li>مراجعة شاملة تساعدك تلمّ أكبر قدر من المنهج في وقت أقل.</li>
+      </ul>
+      <div class="notes-extra">
+        <b>🔥 ومش بس كده!</b>
+        <p>لو ملحقتش تفتح كل الـ Question Banks أو تحل كل الأسئلة، فالملف ده هيكون مرجعك الأساسي، ويغطي معاك أهم النقاط والأسئلة اللي ممكن تكون فاتتك</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 3) DAILY TASKS ================= -->
+  <section>
+    <div class="sec-head">
+      <span class="sec-num">ثالثًا</span>
+      <h2>⏰ نظام المهام والمتابعة اليومية</h2>
+      <p>كل يوم ليك مهام محددة لازم تخلصها — ومش هتكون مجرد مشاهدة للمراجعة!</p>
+    </div>
+
+    <div class="rules">
+      <div class="rule">
+        <div class="ic">📝</div>
+        <p>بعد كل <b>Module</b> هينزل <b>ملف أسئلة</b> مطلوب منك تحله بنفسك.</p>
+      </div>
+      <div class="rule">
+        <div class="ic">📤</div>
+        <p>لازم تلتزم بحل الملف وإرساله في الموعد المحدد — <b>آخر موعد للإرسال: 4 فجرًا من اليوم التالي (بعد 24 ساعة)</b> — عشان اللي بيذاكر بالليل يلحق يخلّص على مهله 🌙.</p>
+      </div>
+      <div class="rule">
+        <div class="ic">🧪</div>
+        <p><b>Google Form</b> لكل Module — وآخر موعد لحله <b>4 فجرًا من اليوم التالي (بعد 24 ساعة)</b> أيضًا.</p>
+      </div>
+      <div class="rule">
+        <div class="ic">🚶</div>
+        <p>هتمشي معانا <b>خطوة بخطوة</b> طول الـ25 يوم — من غير تراكم أو تأجيل.</p>
+      </div>
+    </div>
+
+    <div class="goal-line">الهدف: تكون ماشي معانا أول بأول، ومتتراكمش عليك أي جزئية 🎯</div>
+  </section>
+
+  <!-- ================= 4) DAILY ORAL ================= -->
+  <section>
+    <div class="sec-head">
+      <span class="sec-num">رابعًا</span>
+      <h2>🎤 الأورال اليومي <span dir="ltr">Daily Oral</span></h2>
+      <p>من أهم مميزات نظامنا: متابعة شفوية يومية مع <b>Miss Omnia</b> أو <b>Miss Lobna</b>.</p>
+    </div>
+
+    <div class="oral">
+      <div class="oral-time">
+        <div class="clock">🕗</div>
+        <b>8 مساءً</b>
+        <span>معاد ثابت كل يوم</span>
+        <div><span class="q">سؤالين كل يوم 🎤</span></div>
+      </div>
+      <div>
+        <h3>خلال الأورال هنتأكد من:</h3>
+        <ul class="checklist">
+          <li>إنك خلصت مهام اليوم المطلوبة منك.</li>
+          <li>مدى فهمك واستيعابك للمعلومات.</li>
+          <li>مدى التزامك بالمذاكرة وحل الملفات.</li>
+          <li>تحديد نقاط القوة والضعف عندك.</li>
+          <li>متابعة مستواك بشكل مستمر والتأكد إنك مش بتراكم عليك أي جزء.</li>
+        </ul>
+        <p class="note">الأورال مش مجرد سؤال وجواب — ده تقييم حقيقي لمستواك والتزامك طول فترة المراجعة 💪</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 5) PRICE ================= -->
+  <section id="subscribe">
+    <div class="sec-head">
+      <span class="sec-num">خامسًا</span>
+      <h2>💰 الاشتراك والحجز</h2>
+    </div>
+
+    <div class="price-card">
+      <div class="lbl">سعر الاشتراك في جروب المراجعة</div>
+      <div class="price-amount">250 <small>جنيه</small></div>
+      <p class="incl">شامل الخمس مواد كلها 📚</p>
+
+      <div class="price-notes">
+        <p class="warn">📌 تنبيه مهم: مفيش استرجاع للمبلغ بمجرد دخولك الجروب أو بدء محتوى المراجعة.</p>
+        <p>النظام هيكون على الخمس جروبات — <b>مفيش اشتراك في مواد معينة</b>، لأن نظامنا حل ومتابعة تراكمية على اللي فات واللي هيتاخد.</p>
+      </div>
+
+      <a class="btn btn-primary" href="https://wa.me/201278451389?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9%20O.Nursing%20%D8%A7%D9%84%D8%AE%D9%85%D8%B3%20%D9%85%D9%88%D8%A7%D8%AF%20%D8%A8%D9%80%20250%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener">احجز مكانك على واتساب 💬</a>
+    </div>
+  </section>
+
+  <!-- ================= FINALE ================= -->
+  <div class="finale">
+    <p>
+      إحنا مش هدفنا إنك تخلص الـ25 يوم وخلاص — هدفنا إنك تدخل الامتحان فاهم المنهج،
+      عارف أهم النقاط، حالل بنوك وامتحانات سابقة، وعارف مستواك الحقيقي.
+    </p>
+    <p>
+      مش هتكون مجرد طالب بيسمع مراجعة، لكن هتكون طالب بيتابع، بيحل، بيتقيّم، وبيتحسن يوم بعد يوم ❤️
+    </p>
+    <div class="slogan">25 DAYS OF HARD WORK.<br/>ONE GOAL: YOUR SUCCESS! 🔥</div>
+
+    <span class="brand" aria-label="O.Nursing">
+      <span class="brand-row">
+        <span class="brand-star">✦</span>
+        <span class="brand-script">O<span class="dot">.</span>Nursing</span>
+        <span class="brand-star">✦</span>
+      </span>
+      <svg class="brand-wave" viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6 Q 27 1, 52 6 T 102 6 T 152 6 T 198 6"/></svg>
+    </span>
+    <p class="mission">Your Success Is Our Mission <span>❤️</span></p>
+  </div>
+
+  <footer>
+    المراجعة النهائية — O.Nursing | Miss Omnia Elsayed
+  </footer>
+</main>
+
+<!-- ================= STICKY BAR ================= -->
+<div class="sticky" id="stickyBar">
+  <div class="t">المراجعة النهائية — 25 يوم<small>الخمس مواد + متابعة وأورال يومي</small></div>
+  <a class="btn btn-primary" href="#subscribe">اشترك دلوقتي</a>
+</div>
+
+<script>
+  (function(){
+    var bar = document.getElementById('daysBar');
+    var segs = bar.querySelectorAll('[data-seg]');
+    var cards = document.querySelectorAll('.subject[data-seg]');
+    function highlight(key){
+      segs.forEach(function(s){ s.classList.toggle('dim', key && s.getAttribute('data-seg') !== key); });
+      cards.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-seg') === key); });
+    }
+    cards.forEach(function(c){
+      c.addEventListener('click', function(){
+        var key = c.getAttribute('data-seg');
+        var isActive = c.classList.contains('active');
+        highlight(isActive ? null : key);
+      });
+    });
+    segs.forEach(function(s){
+      s.addEventListener('click', function(){ highlight(s.getAttribute('data-seg')); });
+    });
+
+    var sticky = document.getElementById('stickyBar');
+    function onScroll(){ sticky.classList.toggle('show', window.scrollY > 480); }
+    window.addEventListener('scroll', onScroll, {passive:true});
+    onScroll();
+  })();
+</script>
+<script>
+(function(){
+  var d=document,root=d.documentElement;root.classList.add('js');
+  var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // progress bar + aurora
+  var p=d.createElement('div');p.className='progress';p.innerHTML='<i></i>';d.body.prepend(p);
+  var a=d.createElement('div');a.className='aurora';a.innerHTML='<span></span><span></span><span></span>';d.body.prepend(a);
+  var pi=p.firstChild;
+  // marquee
+  var words=['25 DAYS','5 SUBJECTS','DAILY ORAL','MIND MAPS','FLASH CARDS','QUESTION BANKS','GOOGLE FORMS','O.NURSING SPECIAL NOTES'];
+  var m=d.createElement('div');m.className='marquee';m.setAttribute('aria-hidden','true');
+  var h=words.map(function(w){return '<span>✦ '+w+'</span>'}).join('');
+  m.innerHTML='<div>'+h+h+h+h+'</div>';
+  var hero=d.querySelector('.hero');hero.parentNode.insertBefore(m,hero.nextSibling);
+  // 25-day timeline
+  var bar=d.getElementById('daysBar');
+  var tl=d.createElement('div');tl.className='timeline';tl.setAttribute('aria-hidden','true');
+  var plan=[['obs',6],['ped',6],['he',5],['stat',4],['res',4]],n=0;
+  plan.forEach(function(x){for(var k=0;k<x[1];k++){var i=d.createElement('i');i.className=x[0];i.style.setProperty('--i',n++);i.title='يوم '+n;i.textContent=n;tl.appendChild(i)}});
+  bar.parentNode.insertBefore(tl,bar.nextSibling);
+  // reveal on scroll
+  var sel='.sec-head,.subject,.content-item,.rule,.goal-line,.surprise,.oral,.price-card,.finale>*,.days-total,.days-bar,.timeline';
+  var els=d.querySelectorAll(sel);
+  els.forEach(function(e,i){if(!e.classList.contains('days-bar')&&!e.classList.contains('timeline')&&!e.classList.contains('sec-head'))e.classList.add('reveal');
+    var sib=Array.prototype.indexOf.call(e.parentNode.children,e);e.style.setProperty('--d',Math.min(sib*.08,.4)+'s')});
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+  // count-up
+  function count(el,to,dur){var t0=null;function f(t){if(!t0)t0=t;var k=Math.min((t-t0)/dur,1);k=1-Math.pow(1-k,3);el.firstChild.nodeValue=Math.round(to*k);if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+  if(!rm){d.querySelectorAll('.stat b').forEach(function(b){var v=parseInt(b.textContent,10);if(!isNaN(v)&&String(v)===b.textContent.trim())count(b,v,1600)});
+    var pa=d.querySelector('.price-amount');if(pa&&pa.firstChild){var po=new IntersectionObserver(function(es){if(es[0].isIntersecting){count(pa,250,1500);po.disconnect()}},{threshold:.5});po.observe(pa)}}
+  // subject <-> timeline link
+  function setDim(key){tl.querySelectorAll('i').forEach(function(i){i.classList.toggle('dim',!!key&&!i.classList.contains(key))})}
+  d.querySelectorAll('.subject').forEach(function(c){c.addEventListener('click',function(){setTimeout(function(){var act=d.querySelector('.subject.active');setDim(act?act.getAttribute('data-seg'):null)},0)})});
+  bar.querySelectorAll('[data-seg]').forEach(function(s){s.addEventListener('click',function(){setDim(s.getAttribute('data-seg'))})});
+  // tilt on cards (fine pointers)
+  if(!rm&&matchMedia('(pointer:fine)').matches){d.querySelectorAll('.subject,.content-item,.stat').forEach(function(c){
+    c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(700px) rotateY('+(x*8)+'deg) rotateX('+(-y*8)+'deg) translateY(-6px)'});
+    c.addEventListener('mouseleave',function(){c.style.transform=''})})}
+  // to top
+  var tt=d.createElement('button');tt.className='toTop';tt.setAttribute('aria-label','للأعلى');tt.textContent='↑';tt.onclick=function(){scrollTo({top:0,behavior:'smooth'})};d.body.appendChild(tt);
+  function onS(){var h=root.scrollHeight-innerHeight;pi.style.width=(h>0?scrollY/h*100:0)+'%';tt.classList.toggle('show',scrollY>700)}
+  addEventListener('scroll',onS,{passive:true});onS();
+  // confetti on subscribe click
+  d.querySelectorAll('a[href*="wa.me"]').forEach(function(l){l.addEventListener('click',function(){if(rm)return;var c=['#0c7a57','#2fbd8d','#e3b93e','#e07b12'];for(var i=0;i<40;i++){var s=d.createElement('i');s.className='confetti';s.style.left=Math.random()*100+'vw';s.style.background=c[i%4];s.style.animationDuration=(1.6+Math.random()*1.6)+'s';s.style.animationDelay=Math.random()*.3+'s';d.body.appendChild(s);setTimeout(function(x){x.remove()},3500,s)}})});
+})();
+</script>
+<script>setTimeout(function(){document.querySelectorAll('.reveal,.days-bar,.timeline,.sec-head').forEach(function(e){e.classList.add('in')})},4000);</script>
+<script>(function(){var d=document,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var h=d.querySelector('.hero');if(h){var ns='http://www.w3.org/2000/svg',sv=d.createElementNS(ns,'svg');sv.setAttribute('class','ecg');sv.setAttribute('viewBox','0 0 1000 90');sv.setAttribute('preserveAspectRatio','none');sv.setAttribute('aria-hidden','true');
+var pa=d.createElementNS(ns,'path');pa.setAttribute('d','M0 45 H180 L200 45 L215 15 L235 78 L252 45 H430 L450 45 L465 15 L485 78 L502 45 H680 L700 45 L715 15 L735 78 L752 45 H1000');pa.setAttribute('vector-effect','non-scaling-stroke');sv.appendChild(pa);h.insertBefore(sv,h.firstChild)}
+var tot={obs:6,ped:6,he:5,stat:4,res:4},order=['obs','ped','he','stat','res'];
+d.querySelectorAll('.subject').forEach(function(c){var k=c.getAttribute('data-seg'),a=1;for(var i=0;i<order.indexOf(k);i++)a+=tot[order[i]];
+var r=d.createElement('div');r.className='range';r.textContent='من يوم '+a+' إلى يوم '+(a+tot[k]-1);c.appendChild(r);
+c.addEventListener('click',function(){c.classList.remove('flip');void c.offsetWidth;if(!rm)c.classList.add('flip')})});
+if(!rm){var a=d.querySelector('.aurora'),t=0;addEventListener('scroll',function(){if(t)return;t=requestAnimationFrame(function(){t=0;a.style.setProperty('--py',(scrollY*-.12)+'px')})},{passive:true})}
+d.querySelectorAll('a[href*="wa.me"]').forEach(function(l){l.addEventListener('click',function(){setTimeout(function(){d.querySelectorAll('.confetti').forEach(function(x){x.style.background=['#142a66','#f97316','#5c7cfa','#ffe08a'][Math.floor(Math.random()*4)]})},0)})});
+})();</script>
+</body>
+</html>
